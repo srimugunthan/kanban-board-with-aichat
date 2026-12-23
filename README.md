@@ -2,6 +2,13 @@
 
 A kanban board you can run by typing. The chat turns plain English, pasted lists, spreadsheets and text files into board changes, and the board still works by drag and drop.
 
+
+https://github.com/user-attachments/assets/2355bc59-2352-4ab0-b4dd-6243f1cd5a1b
+
+
+## Demo
+
+
 ## Start
 
 ```
