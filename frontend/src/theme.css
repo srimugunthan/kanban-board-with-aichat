@@ -1,0 +1,31 @@
+/* Every color in the app. light-dark(light theme, dark theme).
+   Excel exports use the same hues: HEX in backend/app/exports.py. */
+:root {
+  color-scheme: light dark;
+
+  --bg: light-dark(#eef0f4, #14171d);
+  --surface: light-dark(#ffffff, #1f232c);
+  --surface-2: light-dark(#f6f7f9, #191d24);
+  --line: light-dark(#d5d9e1, #353b47);
+  --line-strong: light-dark(#7d8595, #79818f);
+  --ink: light-dark(#1b2233, #e9ecf2);
+  --ink-2: light-dark(#545d70, #a9b1c0);
+  --accent: light-dark(#1f4fbf, #9dbdff);
+  --on-accent: light-dark(#ffffff, #10182b);
+  --accent-soft: light-dark(#e3ebfc, #26324d);
+  --danger: light-dark(#b3261e, #ffa69e);
+  --on-danger: light-dark(#ffffff, #2d0b08);
+
+  /* Palette: -bg fills, -fg is text on that fill, -mark is the solid stripe or dot. */
+  --gray-bg: light-dark(#e2e5eb, #323844);    --gray-fg: light-dark(#3f4759, #d3d8e2);    --gray-mark: light-dark(#6f788a, #8f98a9);
+  --blue-bg: light-dark(#d8e6fd, #1f3459);    --blue-fg: light-dark(#173f8f, #bcd4ff);    --blue-mark: light-dark(#2f6fe0, #6ba0fb);
+  --amber-bg: light-dark(#fbe7bd, #4a360f);   --amber-fg: light-dark(#6b4400, #fbd78d);   --amber-mark: light-dark(#d38a0c, #e9aa3a);
+  --green-bg: light-dark(#d2efdc, #173d28);   --green-fg: light-dark(#14532d, #a9e5c0);   --green-mark: light-dark(#23935a, #4fbf82);
+  --red-bg: light-dark(#fbd9d6, #541f1c);     --red-fg: light-dark(#8c1d18, #ffc4bf);     --red-mark: light-dark(#d1342b, #f2665c);
+  --orange-bg: light-dark(#fddfc7, #502b10);  --orange-fg: light-dark(#7a3403, #ffcaa1);  --orange-mark: light-dark(#e06c14, #f59049);
+  --yellow-bg: light-dark(#f8eeb0, #453c0b);  --yellow-fg: light-dark(#5a4900, #f3e287);  --yellow-mark: light-dark(#c7a500, #dcc132);
+  --teal-bg: light-dark(#cdeeec, #103e3d);    --teal-fg: light-dark(#0b4f4d, #9fe3df);    --teal-mark: light-dark(#12908b, #3dbdb7);
+  --purple-bg: light-dark(#e7ddfb, #372758);  --purple-fg: light-dark(#4f2d93, #d8c6ff);  --purple-mark: light-dark(#7c4fd6, #a582f0);
+  --pink-bg: light-dark(#fcdbe9, #4f1e37);    --pink-fg: light-dark(#86184f, #ffc0da);    --pink-mark: light-dark(#d23b82, #ee74a9);
+  --slate-mark: light-dark(#7f93b2, #7d93b5); --slate-fg: light-dark(#4a5c7a, #b3c3db);
+}

@@ -1,0 +1,15 @@
+data
+demo-data
+.env
+.git
+.claude
+**/.venv
+**/node_modules
+**/dist
+**/__pycache__
+**/.pytest_cache
+**/.DS_Store
+**/._*
+**/*.log
+**/*.swp
+**/~$*

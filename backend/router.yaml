@@ -1,0 +1,20 @@
+# Which model serves which tier. Any LiteLLM model name works.
+# If the local model below is not installed, the first installed Ollama model
+# that supports tool calling is used instead.
+local:
+  model: ollama_chat/qwen2.5:7b-instruct
+  api_base: http://localhost:11434
+cloud:
+  model: anthropic/claude-sonnet-5-5
+  api_key_env: ANTHROPIC_API_KEY
+  params:                   # sent as-is to this provider
+    output_config: {effort: low}   # short commands need little thinking; raise it for harder requests
+cloud_fallback:
+  model: openai/gpt-4o-mini
+  api_key_env: OPENAI_API_KEY
+router:
+  default_mode: auto        # local | cloud | auto
+  timeout_s: 20             # local model, when something else can take over
+  local_only_timeout_s: 120 # local model, when it is the only choice
+  cloud_timeout_s: 60
+  max_list_items_local: 10  # longer lists go straight to the complex tier
